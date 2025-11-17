@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    transition: all 0.2s ease;
+  }
+  
+  body {
+    font-family: sans-serif;
+    background: linear-gradient(135deg, #0a0e27 0%, #0f1437 100%);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply backdrop-blur-xl bg-white/5 border border-white/20 rounded-lg;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  .glass-panel-cyan {
+    @apply glass-panel;
+    box-shadow: 0 8px 32px rgba(0, 243, 255, 0.2);
+    border-color: rgba(0, 243, 255, 0.3);
+  }
+  
+  .glass-panel-purple {
+    @apply glass-panel;
+    box-shadow: 0 8px 32px rgba(192, 0, 255, 0.2);
+    border-color: rgba(192, 0, 255, 0.3);
+  }
+  
+  .neon-glow-cyan {
+    @apply shadow-neon-cyan;
+  }
+  
+  .neon-glow-purple {
+    @apply shadow-neon-purple;
+  }
+  
+  .neon-border-cyan {
+    border-color: rgba(0, 243, 255, 0.5);
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3), inset 0 0 10px rgba(0, 243, 255, 0.1);
+  }
+  
+  .neon-border-purple {
+    border-color: rgba(192, 0, 255, 0.5);
+    box-shadow: 0 0 10px rgba(192, 0, 255, 0.3), inset 0 0 10px rgba(192, 0, 255, 0.1);
+  }
+  
+  .glass-input {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded px-3 py-2 text-text-primary placeholder-text-muted focus:outline-none focus:border-accent-cyan focus:neon-border-cyan;
+  }
+  
+  .glass-button {
+    @apply backdrop-blur-xl bg-white/5 border border-white/20 rounded-lg px-4 py-2 text-text-primary hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+  
+  .glass-button-cyan {
+    @apply glass-button;
+    box-shadow: 0 8px 32px rgba(0, 243, 255, 0.2);
+    border-color: rgba(0, 243, 255, 0.3);
+  }
+  
+  .glass-button-purple {
+    @apply glass-button;
+    box-shadow: 0 8px 32px rgba(192, 0, 255, 0.2);
+    border-color: rgba(192, 0, 255, 0.3);
+  }
+}
